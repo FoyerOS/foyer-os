@@ -1,0 +1,9 @@
+# kas-managed repos (fetched per kas/base.yml, not part of this repo)
+/bitbake/
+/core/
+/meta-oe/
+
+# kas build output and local state
+/build/
+/.kas_gnupg/
+.kas_shell_history
