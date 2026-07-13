@@ -39,12 +39,19 @@ repos:
     layers:
       meta-oe:
       meta-python:
+      meta-filesystems:
+      meta-networking:
+  meta-virtualization:
+    url: https://git.yoctoproject.org/meta-virtualization
+    branch: wrynose
+    commit: 781735b97ae5013cacabbecd38e6da6b510cf3fb
+    layers:
+      .:
   foyer:
-    url: https://github.com/FoyerOS/foyer-os.git
+    url: https://github.com/FoyerOS/meta-foyer.git
     branch: main
-    tag: foyer-0.0.1
     signed: false
-    layers: 
+    layers:
       .:
   
 

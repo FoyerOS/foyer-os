@@ -2,6 +2,8 @@
 /bitbake/
 /core/
 /meta-oe/
+/meta-virtualization/
+/foyer/
 
 # kas build output and local state
 /build/
