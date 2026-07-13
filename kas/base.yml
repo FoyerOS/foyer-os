@@ -1,0 +1,50 @@
+header:
+  version: 19
+
+# Optionally provide keys to verify signed repositories
+signers:
+  YoctoBuildandRelease:
+    fingerprint: 2AFB13F28FBBB0D1B9DAF63087EB3D32FB631AD9
+    gpg_keyserver: keyserver.ubuntu.com
+
+machine: qemux86-64
+distro: foyer
+
+target: foyer-image-dev
+
+repos:
+  bitbake:
+    url: https://git.openembedded.org/bitbake
+    tag: yocto-6.1_M1
+    commit: f5f756363bc6a67f1d5b821d30d509df6cab01ea
+    signed: true
+    allowed_signers:
+      - YoctoBuildandRelease
+    # this repo does not provide any layers
+    layers: {}
+
+  core:
+    url: https://git.openembedded.org/openembedded-core
+    tag: yocto-6.1_M1
+    commit: b5c24e1491dcb9ab0f782df6be6582fbd2151724
+    signed: true
+    allowed_signers:
+      - YoctoBuildandRelease
+    layers:
+      meta:
+  meta-oe:
+    url: https://git.openembedded.org/meta-openembedded
+    branch: wrynose
+    commit: 100027977216601000cbefc42c2ff6cf667e7b5e
+    layers:
+      meta-oe:
+      meta-python:
+  foyer:
+    url: https://github.com/FoyerOS/foyer-os.git
+    branch: main
+    tag: foyer-0.0.1
+    signed: false
+    layers: 
+      .:
+  
+
