@@ -7,7 +7,7 @@ signers:
     fingerprint: 2AFB13F28FBBB0D1B9DAF63087EB3D32FB631AD9
     gpg_keyserver: keyserver.ubuntu.com
 
-machine: qemux86-64
+machine: foyer-x86-64
 distro: foyer
 
 target: foyer-image-dev
@@ -47,6 +47,12 @@ repos:
     commit: 781735b97ae5013cacabbecd38e6da6b510cf3fb
     layers:
       .:
+  meta-rauc:
+    url: https://github.com/rauc/meta-rauc
+    branch: wrynose
+    commit: 38da0e5866a953e664001ba90b5edad68d68cd5d
+    layers:
+      .:
   foyer:
     url: https://github.com/FoyerOS/meta-foyer.git
     branch: main
@@ -54,4 +60,14 @@ repos:
     layers:
       .:
   
-
+  meta-rust-bin:
+    # Once https://github.com/rust-embedded/meta-rust-bin/pull/239 is closed, uncomment below
+    # url: https://github.com/rust-embedded/meta-rust-bin 
+    # branch: master
+    # commit: 06baf6f09c715ea435dfe587f87d14746d30e3b1
+    url: https://github.com/PeakDesign/meta-rust-bin
+    branch: wrynose 
+    commit: 563929f1788d63dc03c25ac9c36bd17071d4e8e9
+    layers:
+      .:
+  

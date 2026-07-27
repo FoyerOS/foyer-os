@@ -4,6 +4,7 @@
 /meta-oe/
 /meta-virtualization/
 /meta-rust-bin/
+/meta-rauc/
 /foyer/
 
 # kas build output and local state
