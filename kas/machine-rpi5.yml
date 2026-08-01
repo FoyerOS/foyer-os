@@ -1,0 +1,14 @@
+header:
+  version: 19
+
+machine: foyer-rpi5
+
+# meta-raspberrypi goes in the Pi fragments, not base.yml, so an x86 or
+# arm64 build never fetches or parses it.
+repos:
+  meta-raspberrypi:
+    url: https://git.yoctoproject.org/meta-raspberrypi
+    branch: wrynose
+    commit: f62c67921474370829d24a4fa01ef88543f3906b
+    layers:
+      .:
