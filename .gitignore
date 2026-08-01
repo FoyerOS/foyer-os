@@ -1,10 +1,12 @@
-# kas-managed repos (fetched per kas/base.yml, not part of this repo)
+# kas-managed repos (fetched per kas/base.yml or the Pi kas fragments, not
+# part of this repo)
 /bitbake/
 /core/
 /meta-oe/
 /meta-virtualization/
 /meta-rust-bin/
 /meta-rauc/
+/meta-raspberrypi/
 /foyer/
 
 # kas build output and local state
