@@ -56,7 +56,7 @@ repos:
   foyer:
     url: https://github.com/FoyerOS/meta-foyer.git
     branch: main
-    commit: 8508d445f80600ddec5303603ded6ad41a55aaae
+    commit: ba69d0787ff2efecfd5ddeb968c2ac02bfe2b59d
     signed: false
     layers:
       .:
